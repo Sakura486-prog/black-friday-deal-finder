@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="黑五验价所：36 个 2026 黑五优惠，全部于 2026-11-26 在商店或点名商店的汇总里核过价，每个都标明是真便宜还是常规优惠。">
+<title>黑五验价所 · 2026 黑五真便宜榜</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY 2026 · 价格核查于 2026-11-26</p>
+    <h1>黑五验价所</h1>
+    <p class="tagline">不抄榜单，不编价格。36 个优惠逐一验过价，真便宜还是常规操作，每个都写清证据。</p>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+
+<main>
+  <section class="picks" id="picks" aria-label="今日最值得看的三条"></section>
+
+  <section class="toolbar" aria-label="搜索与筛选">
+    <div class="search-row">
+      <label class="search-box">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="搜商品、商店或分类，例如 Steam、年付、游戏…" autocomplete="off">
+      </label>
+      <label class="sort-box">排序
+        <select id="sort">
+          <option value="discount">折扣最大</option>
+          <option value="price">价格最低</option>
+          <option value="deadline">截止最近</option>
+          <option value="name">名称 A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="chip-row" id="categories" role="group" aria-label="按分类筛选"></div>
+    <div class="filter-row">
+      <label>商店
+        <select id="store"></select>
+      </label>
+      <label>折扣
+        <select id="minDiscount">
+          <option value="0">不限折扣</option>
+          <option value="30">至少 7 折（−30%）</option>
+          <option value="50">至少 5 折（−50%）</option>
+          <option value="70">至少 3 折（−70%）</option>
+          <option value="80">至少 2 折（−80%）</option>
+        </select>
+      </label>
+      <label class="check"><input id="verifiedOnly" type="checkbox"> 只看已核实</label>
+      <button id="reset" type="button">清除筛选</button>
+    </div>
+    <p class="result-line" id="resultLine" aria-live="polite"></p>
+  </section>
+
+  <section class="grid" id="grid" aria-label="优惠列表"></section>
+  <p class="empty" id="empty" hidden>没有符合条件的优惠，换个关键词或放宽筛选试试。</p>
+</main>
+
+<footer>
+  <p>全部 36 个优惠的价格均于 <strong>2026-11-26</strong> 在商店页面或点名商店的汇总来源里核对过；每张卡片都写明来源与核查日期。3 个标「未核实」的优惠价格未经逐一确认，下单前请务必在商店结账页再核对一次。</p>
+  <p>价格按来源货币显示（美元 / 人民币）；部分为“约数”或“起价”，以商店结账页为准。截止日为来源给出的日期或约数，未公布的写明“未公布”。</p>
+  <p>黑五验价所 · 静态页面，离线可看，不收集任何信息。</p>
+</footer>
+</body>
+</html>
